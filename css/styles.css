@@ -844,6 +844,23 @@ h3 {
   object-position: center 10%;
 }
 
+.member-photo-gallery {
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+.member-photo-card,
+.member-gallery-photo {
+  width: 100%;
+}
+
+.member-gallery-photo {
+  aspect-ratio: 4 / 3;
+  height: auto;
+  min-height: 280px;
+  background: #e9eee7;
+}
+
 .member-card-photo span {
   padding: 10px 14px;
   border: 1px dashed #9aa79e;
