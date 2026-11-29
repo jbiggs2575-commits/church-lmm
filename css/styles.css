@@ -332,17 +332,20 @@ h3 {
 }
 
 .daily-bible-art {
-  display: grid;
+  position: relative;
   min-height: 320px;
-  place-items: center;
-  padding: 34px;
+  overflow: hidden;
   background: linear-gradient(145deg, #f3ead8, #e9eee7);
 }
 
 .daily-bible-art img {
+  position: absolute;
+  inset: 0;
   display: block;
-  width: min(100%, 360px);
-  max-height: 280px;
+  width: 100%;
+  height: 100%;
+  padding: 16px;
+  object-fit: contain;
 }
 
 .daily-bible-content {
@@ -777,11 +780,25 @@ h3 {
   font-size: clamp(1.8rem, 3.5vw, 2.5rem);
 }
 
+.bishop-bio h2 {
+  font-family: var(--serif);
+  text-align: center;
+}
+
 .churchHistory p {
   margin: 0;
   color: var(--ink);
   font-size: 1.02rem;
   line-height: 1.85;
+}
+
+.bishops {
+  display: block;
+  width: min(100%, 560px);
+  height: auto;
+  margin: 28px auto;
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(24, 58, 50, 0.12);
 }
 
 .churchHistory p + p {
@@ -924,22 +941,25 @@ h3 {
 }
 
 .ministry-detail-image {
+  display: block;
+  width: 100%;
+  height: 255px;
   min-height: 255px;
-  background-position: center;
-  background-size: cover;
+  border-radius: 8px;
+  object-fit: cover;
 }
 
-.kids-photo {
-  /* background-image: url("https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=1000&q=80"); */
-  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfG9FADk11TNDxoEALGDIh_ZkDiamhuigVRnOQrStZWg&s=10")
+.ministry-detail-callout {
+  display: block;
+  margin-top: 32px;
+  padding: clamp(28px, 5vw, 48px);
+  border: 0;
+  border-radius: 8px;
+  background: var(--sage);
 }
 
-.groups-photo {
-  background-image: url("https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1000&q=80");
-}
-
-.serve-photo {
-  background-image: url("https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1000&q=80");
+.ministry-detail-callout > div {
+  max-width: 720px;
 }
 
 .ministry-detail h2 {
@@ -1149,12 +1169,58 @@ h3 {
   transform: scale(1.12);
 }
 
-#carousel .carousel-item img {
+.ghana-gallery-section {
+  padding: 64px 0 80px;
+  background: var(--cream);
+  text-align: center;
+}
+
+.ghana-gallery-section h2 {
+  margin-bottom: 20px;
+  color: var(--forest);
+  font-family: var(--serif);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+.ghana-gallery-banner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  color: #fff;
+  background: var(--forest);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.ministry-carousel {
+  max-width: 900px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 16px 40px rgba(24, 58, 50, 0.14);
+}
+
+.ministry-carousel .carousel-item img {
   display: block;
   width: min(100%, 900px);
   height: clamp(240px, 45vw, 480px);
   margin-inline: auto;
   object-fit: contain;
+}
+
+.ministry-carousel .carousel-control-prev,
+.ministry-carousel .carousel-control-next {
+  width: 12%;
+  background: linear-gradient(90deg, rgba(16, 43, 37, 0.45), transparent);
+}
+
+.ministry-carousel .carousel-control-next {
+  background: linear-gradient(270deg, rgba(16, 43, 37, 0.45), transparent);
+}
+
+.ministry-carousel .carousel-indicators {
+  margin-bottom: 12px;
 }
 
 @media (max-width: 767.98px) {
@@ -1201,11 +1267,10 @@ h3 {
 
   .daily-bible-art {
     min-height: 220px;
-    padding: 24px;
   }
 
   .daily-bible-art img {
-    max-height: 190px;
+    height: 100%;
   }
 
   .daily-bible-content {
@@ -1322,6 +1387,7 @@ h3 {
   }
 
   .ministry-detail-image {
+    height: 230px;
     min-height: 230px;
   }
 }
