@@ -1174,15 +1174,6 @@ h3 {
   text-align: left;
 }
 
-.visit-request-trap {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-}
-
 .visit-request-form .form-label {
   margin-bottom: 6px;
   color: var(--ink);
@@ -1198,21 +1189,12 @@ h3 {
   min-width: 160px;
 }
 
-.visit-request-privacy,
-.visit-request-status {
+.visit-request-privacy {
   margin: 0;
   color: var(--muted);
   font-size: 0.82rem;
   line-height: 1.5;
   text-align: center;
-}
-
-.visit-request-status:empty {
-  display: none;
-}
-
-.visit-request-status[data-state="error"] {
-  color: #9c2f2f;
 }
 
 .contact-callout h2 {

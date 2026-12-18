@@ -111,11 +111,9 @@
             <h2 id="visit-request-title">Send the Bishop a message</h2>
             <p>Leave your email and a message, and the Bishop can get back to you.</p>
           </div>
-          <form id="visit-request-form" class="visit-request-form" action="/api/visit" method="post">
-            <div class="visit-request-trap" aria-hidden="true">
-              <label for="visit-website">Leave this blank</label>
-              <input id="visit-website" name="website" type="text" tabindex="-1" autocomplete="off">
-            </div>
+          <form class="visit-request-form" action="https://formsubmit.co/gracenhim@comcast.net" method="post">
+            <input type="hidden" name="_subject" value="New website visit request">
+            <input type="hidden" name="_template" value="table">
             <div>
               <label class="form-label" for="visit-name">Your name</label>
               <input class="form-control" id="visit-name" name="name" type="text" autocomplete="name"
@@ -132,8 +130,7 @@
                 required></textarea>
             </div>
             <button class="btn btn-primary-custom" type="submit">Send message</button>
-            <p class="visit-request-privacy">Your name, email, and message will be sent to Resend to deliver your request.</p>
-            <p class="visit-request-status" id="visit-request-status" role="status" aria-live="polite"></p>
+            <p class="visit-request-privacy">FormSubmit processes this form and forwards your message to the church email.</p>
           </form>
         </section>
       </div>
@@ -155,7 +152,6 @@
     integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
     crossorigin="anonymous"></script>
   <script src="../js/church-events.js" defer></script>
-  <script src="../js/visit-request.js" defer></script>
 </body>
 
 </html>
