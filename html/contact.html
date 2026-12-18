@@ -105,6 +105,37 @@
             </div>
           </div>
         </div>
+        <section class="visit-request-section" aria-labelledby="visit-request-title">
+          <div class="visit-request-heading">
+            <p class="eyebrow">WE’D LOVE TO HEAR FROM YOU</p>
+            <h2 id="visit-request-title">Send the Bishop a message</h2>
+            <p>Leave your email and a message, and the Bishop can get back to you.</p>
+          </div>
+          <form id="visit-request-form" class="visit-request-form" action="/api/visit" method="post">
+            <div class="visit-request-trap" aria-hidden="true">
+              <label for="visit-website">Leave this blank</label>
+              <input id="visit-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <div>
+              <label class="form-label" for="visit-name">Your name</label>
+              <input class="form-control" id="visit-name" name="name" type="text" autocomplete="name"
+                maxlength="100" required>
+            </div>
+            <div>
+              <label class="form-label" for="visit-email">Email address</label>
+              <input class="form-control" id="visit-email" name="email" type="email" autocomplete="email"
+                maxlength="254" required>
+            </div>
+            <div>
+              <label class="form-label" for="visit-message">How can we help?</label>
+              <textarea class="form-control" id="visit-message" name="message" rows="5" maxlength="5000"
+                required></textarea>
+            </div>
+            <button class="btn btn-primary-custom" type="submit">Send message</button>
+            <p class="visit-request-privacy">Your name, email, and message will be sent to Resend to deliver your request.</p>
+            <p class="visit-request-status" id="visit-request-status" role="status" aria-live="polite"></p>
+          </form>
+        </section>
       </div>
     </section>
   </main>
@@ -124,6 +155,7 @@
     integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
     crossorigin="anonymous"></script>
   <script src="../js/church-events.js" defer></script>
+  <script src="../js/visit-request.js" defer></script>
 </body>
 
 </html>

@@ -26,6 +26,10 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+main {
+  text-align: center;
+}
+
 a {
   color: inherit;
 }
@@ -155,7 +159,7 @@ a:hover {
   overflow: hidden;
   color: #fff;
   /* background: #34443a url("https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=2000&q=85") center 42% / cover no-repeat; */
-  background-image: url("../pics/LMM\ sign1.jpg");
+  background-image: url("../pics/LivingMannaMinistries.jpg");
   background-position: center 42%;
   background-size: cover;
   background-repeat: no-repeat;
@@ -194,7 +198,7 @@ h3 {
 
 .hero h1 {
   max-width: 720px;
-  margin: 0 0 20px;
+  margin: 0 auto 20px;
   font-size: clamp(3.1rem, 7vw, 5.7rem);
   font-weight: 500;
   letter-spacing: -0.045em;
@@ -208,10 +212,14 @@ h3 {
 
 .hero-copy {
   max-width: 510px;
-  margin-bottom: 30px;
+  margin: 0 auto 30px;
   color: rgba(255, 255, 255, 0.86);
   font-size: 1.08rem;
   line-height: 1.75;
+}
+
+.hero-content > .d-flex {
+  justify-content: center;
 }
 
 .hero .btn {
@@ -383,8 +391,8 @@ h3 {
 
 .daily-bible-quote {
   margin: 0;
-  padding-left: 20px;
-  border-left: 3px solid var(--gold);
+  padding-top: 18px;
+  border-top: 3px solid var(--gold);
 }
 
 .daily-bible-quote p {
@@ -1138,6 +1146,73 @@ h3 {
   padding: 28px;
   color: #fff;
   background: var(--forest);
+}
+
+.visit-request-section {
+  max-width: 760px;
+  margin: 56px auto 0;
+  padding: clamp(26px, 5vw, 48px);
+  border-top: 4px solid var(--gold);
+  border-radius: 6px;
+  background: var(--cream);
+}
+
+.visit-request-heading h2 {
+  margin-bottom: 10px;
+  color: var(--forest);
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+}
+
+.visit-request-heading > p:last-child {
+  margin-bottom: 28px;
+  color: var(--muted);
+}
+
+.visit-request-form {
+  display: grid;
+  gap: 18px;
+  text-align: left;
+}
+
+.visit-request-trap {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.visit-request-form .form-label {
+  margin-bottom: 6px;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.visit-request-form textarea {
+  resize: vertical;
+}
+
+.visit-request-form button {
+  justify-self: center;
+  min-width: 160px;
+}
+
+.visit-request-privacy,
+.visit-request-status {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.visit-request-status:empty {
+  display: none;
+}
+
+.visit-request-status[data-state="error"] {
+  color: #9c2f2f;
 }
 
 .contact-callout h2 {
