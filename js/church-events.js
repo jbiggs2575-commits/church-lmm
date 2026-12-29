@@ -2,7 +2,7 @@ const churchEvents = [
   // Add events as { date: "YYYY-MM-DD", title: "Event name", subtitle: "Optional smaller text", time: "6:00 PM" }.
   { date: "2026-12-13", title: "Billy Ballenger", time: "10:00 AM", website: "https://billyballenger.com" },
 
-  { date: "2027-01-09", title: "Men's Fellowship", subtitle: "Every second Saturday of the month", time: "10:00 AM" },
+  { date: "2027-01-09", title: "Men's Fellowship", subtitle: "Every second Saturday of the month", time: "9:30 AM" },
 ];
 
 const eventsContainer = document.querySelector("#church-upcoming-events");
